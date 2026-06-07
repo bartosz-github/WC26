@@ -4,6 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+    <style>
+        table, th, td {
+        border:3px solid white;
+        border-collapse: collapse;
+        border-radius: 10px;
+        th, td {
+        background-color: #cfcfcf7c;
+        }
+    </style>
+
 </head>
 <body>
     <form> <!--<form action="/action_page.php" id="carform">-->
@@ -139,7 +150,7 @@
         </select>
     </form><br>
 
-    <?php
+<!--     <?php
         echo "Hi ... it is : " .date('d-m-y');
         echo "<br><br>";
         $groupA = array("Mexico", "South Africa", "South Korea", "Czech Republic");
@@ -149,6 +160,231 @@
         foreach($groupA as $team){
             echo $team . "<br>";
         }
-    ?>
+    ?> -->
+<h4>Venues</h4>
+<table>
+    <tr>
+        <th>	Region</th>
+        <th>	City</th>
+        <th>	Country</th>
+        <th>	Stadium</th>
+        <th>	Oficial capacity</th>
+        <th>	Fifa capacity</th>
+        <th>	World Cup matches</th>
+        <th>	Type</th>
+        <th>	Opened</th>
+        <th>	Time difference vs BST (hrs)</th>
+        <th>	Average external daily high in June (C)</th>
+    </tr>
+    <tr>		
+        <td>	Central	</td>
+        <td>	Dallas (Texas)	</td>
+        <td>	USA	</td>
+        <td>	AT&T Stadium*	</td>
+        <td>	94000	</td>
+        <td>	70122	</td>
+        <td>	9	</td>
+        <td>	Retractable roof, temporary grass pitch	</td>
+        <td>	2009	</td>
+        <td>	-6	</td>
+        <td>	33	</td>
+    </tr>		
+    <tr>		
+        <td>	Central	</td>
+        <td>	Guadalajara (Jalisco)	</td>
+        <td>	Mexico	</td>
+        <td>	Estadio Akron	</td>
+        <td>	48000	</td>
+        <td>	44330	</td>
+        <td>	4	</td>
+        <td>	Outdoor, permanent grass pitch	</td>
+        <td>	2010	</td>
+        <td>	-7	</td>
+        <td>	28	</td>
+    </tr>		
+    <tr>		
+        <td>	Central	</td>
+        <td>	Houston (Texas)	</td>
+        <td>	USA	</td>
+        <td>	NRG Stadium*	</td>
+        <td>	72000	</td>
+        <td>	68311	</td>
+        <td>	7	</td>
+        <td>	Retractable roof, temporary grass pitch	</td>
+        <td>	2002	</td>
+        <td>	-6	</td>
+        <td>	33	</td>
+    </tr>		
+    <tr>		
+        <td>	Central	</td>
+        <td>	Kansas City (Missouri)	</td>
+        <td>	USA	</td>
+        <td>	Arrowhead Stadium	</td>
+        <td>	73000	</td>
+        <td>	67513	</td>
+        <td>	6	</td>
+        <td>	Outdoor, permanent grass pitch	</td>
+        <td>	1972	</td>
+        <td>	-6	</td>
+        <td>	30	</td>
+    </tr>		
+    <tr>		
+        <td>	Central	</td>
+        <td>	Mexico City (Ciudad de México)	</td>
+        <td>	Mexico	</td>
+        <td>	Estadio Azteca	</td>
+        <td>	83000	</td>
+        <td>	72766	</td>
+        <td>	5	</td>
+        <td>	Outdoor, permanent grass pitch	</td>
+        <td>	1966	</td>
+        <td>	-7	</td>
+        <td>	24	</td>
+    </tr>		
+    <tr>		
+        <td>	Central	</td>
+        <td>	Monterrey (Nuevo León)	</td>
+        <td>	Mexico	</td>
+        <td>	Estadio BBVA	</td>
+        <td>	53500	</td>
+        <td>	50113	</td>
+        <td>	4	</td>
+        <td>	 Outdoor, permanent grass pitch	</td>
+        <td>	2015	</td>
+        <td>	-7	</td>
+        <td>	34	</td>
+    </tr>		
+    <tr>		
+        <td>	Eastern	</td>
+        <td>	Atlanta (Georgia)	</td>
+        <td>	USA	</td>
+        <td>	Mercedes-Benz Stadium*	</td>
+        <td>	75000	</td>
+        <td>	67382	</td>
+        <td>	8	</td>
+        <td>	Retractable roof, temporary grass pitch	</td>
+        <td>	2017	</td>
+        <td>	-5	</td>
+        <td>	30	</td>
+    </tr>		
+    <tr>		
+        <td>	Eastern	</td>
+        <td>	Boston (Massachusetts)	</td>
+        <td>	USA	</td>
+        <td>	Gillette Stadium	</td>
+        <td>	65000	</td>
+        <td>	63815	</td>
+        <td>	7	</td>
+        <td>	Outdoor, temporary grass pitch	</td>
+        <td>	2002	</td>
+        <td>	-5	</td>
+        <td>	26	</td>
+    </tr>		
+    <tr>		
+        <td>	Eastern	</td>
+        <td>	Miami (Florida)	</td>
+        <td>	USA	</td>
+        <td>	Hard Rock Stadium	</td>
+        <td>	65000	</td>
+        <td>	64091	</td>
+        <td>	7	</td>
+        <td>	Outdoor, permanent grass pitch	</td>
+        <td>	1987	</td>
+        <td>	-5	</td>
+        <td>	31	</td>
+    </tr>		
+    <tr>		
+        <td>	Eastern	</td>
+        <td>	New York (New Jersey)	</td>
+        <td>	USA	</td>
+        <td>	MetLife Stadium	</td>
+        <td>	82500	</td>
+        <td>	78576	</td>
+        <td>	8	</td>
+        <td>	Outdoor, temporary grass pitch	</td>
+        <td>	2010	</td>
+        <td>	-5	</td>
+        <td>	27	</td>
+    </tr>		
+    <tr>		
+        <td>	Eastern	</td>
+        <td>	Philadelphia (Pennsylvania)	</td>
+        <td>	USA	</td>
+        <td>	Lincoln Financial Field	</td>
+        <td>	69000	</td>
+        <td>	65827	</td>
+        <td>	6	</td>
+        <td>	Outdoor, permanent grass pitch	</td>
+        <td>	2003	</td>
+        <td>	-5	</td>
+        <td>	28	</td>
+    </tr>		
+    <tr>		
+        <td>	Eastern	</td>
+        <td>	Toronto (Ontario)	</td>
+        <td>	Canada	</td>
+        <td>	BMO Field	</td>
+        <td>	45000	</td>
+        <td>	44315	</td>
+        <td>	6	</td>
+        <td>	Outdoor, permanent grass pitch	</td>
+        <td>	2007	</td>
+        <td>	-5	</td>
+        <td>	23	</td>
+    </tr>		
+    <tr>		
+        <td>	Western	</td>
+        <td>	Los Angeles (California)	</td>
+        <td>	USA	</td>
+        <td>	SoFi Stadium*	</td>
+        <td>	70000	</td>
+        <td>	69650	</td>
+        <td>	8	</td>
+        <td>	Indoor/outdoor hybrid, temporary grass pitch	</td>
+        <td>	2020	</td>
+        <td>	-8	</td>
+        <td>	24	</td>
+    </tr>		
+    <tr>		
+        <td>	Western	</td>
+        <td>	San Francisco (California)	</td>
+        <td>	USA	</td>
+        <td>	Levi's Stadium	</td>
+        <td>	71000	</td>
+        <td>	69391	</td>
+        <td>	6	</td>
+        <td>	Outdoor, permanent grass pitch	</td>
+        <td>	2014	</td>
+        <td>	-8	</td>
+        <td>	24	</td>
+    </tr>		
+    <tr>		
+        <td>	Western	</td>
+        <td>	Seattle (Washington)	</td>
+        <td>	USA	</td>
+        <td>	Lumen Field	</td>
+        <td>	69000	</td>
+        <td>	65123	</td>
+        <td>	6	</td>
+        <td>	Outdoor, temporary grass pitch	</td>
+        <td>	2004	</td>
+        <td>	-8	</td>
+        <td>	22	</td>
+    </tr>		
+    <tr>		
+        <td>	Western	</td>
+        <td>	Vancouver (British Columbia)	</td>
+        <td>	Canada	</td>
+        <td>	BC Place*	</td>
+        <td>	54000	</td>
+        <td>	48821	</td>
+        <td>	7	</td>
+        <td>	Retractable roof, temporary grass pitch	</td>
+        <td>	1983	</td>
+        <td>	-8	</td>
+        <td>	20	</td>
+    </tr>		
+</table>
+<small>* - indoor stadium with a fixed or retractable roof with interior climate control</small>
 </body>
 </html>
